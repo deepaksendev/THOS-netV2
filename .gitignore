@@ -1,0 +1,14 @@
+venv/
+thosenv/
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+*.h5
+*.npy
+
+models/
+processed_datasets/
+
+*.log

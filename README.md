@@ -15,6 +15,84 @@ The Gesture_X predictions you see below should be treated as Gesture_(X-1) accor
 
 ![output1](https://github.com/user-attachments/assets/5d704a2c-2f42-4645-a59e-fc8077fb896b)
 
+## THos-netV2 Enhancements
+
+This repository also includes my independent research and experimentation built on top of the original THOS framework.
+
+### About THos-netV2
+
+THos-netV2 is an enhanced implementation developed as an individual research project focusing on two-hand on-skin gesture recognition using Deep Learning and Computer Vision.
+
+Key contributions include:
+
+* Additional experimentation with model architectures
+* Real-time gesture prediction pipeline
+* Visualization and performance analysis tools
+* Training and evaluation notebooks
+* Camera-based gesture testing utilities
+* Model performance evaluation achieving approximately 89% classification accuracy
+
+### Technologies Used
+
+* Python
+* TensorFlow / Keras
+* OpenCV
+* NumPy
+* Matplotlib
+* Jupyter Notebook
+
+### Gesture Classes
+
+The model is trained to classify 9 gesture categories:
+
+* Gesture 0
+* Gesture 1
+* Gesture 2
+* Gesture 3
+* Gesture 4
+* Gesture 5
+* Gesture 6
+* Gesture 7
+* Gesture 8
+
+### Additional Files Included
+
+* `test_camera.py`
+* `thos_prediction.py`
+* `train.py`
+* `train1.py`
+* `visualize.py`
+* `THOSnet_train.ipynb`
+* `THOSnetPredictions.ipynb`
+
+### Results
+
+* Accuracy: ~89%
+* Real-time webcam inference supported
+* GPU accelerated TensorFlow training supported
+
+### THos-netV2 Architectural Improvement
+
+One of the major modifications introduced in THos-netV2 was replacing the original **BiLSTM (Bidirectional Long Short-Term Memory)** layers with **BiGRU (Bidirectional Gated Recurrent Unit)** layers.
+
+#### Motivation
+
+While BiLSTM networks provide strong sequence-learning capabilities, they require more computational resources and memory during training and inference.
+
+The objective of THos-netV2 was to improve practical usability on systems without dedicated GPUs.
+
+#### Benefits of BiGRU
+
+* Reduced computational complexity
+* Faster training time
+* Lower memory consumption
+* Improved CPU compatibility
+* Faster inference during real-time gesture recognition
+* Easier deployment on resource-constrained devices
+
+#### Result
+
+The modified THos-netV2 architecture achieved approximately **89% classification accuracy** while providing better efficiency for CPU-based execution compared to the original implementation.
 
 
 ## Dataset Access
